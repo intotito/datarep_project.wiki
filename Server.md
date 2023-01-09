@@ -18,3 +18,6 @@ As part of the specification for the Web Application, the Server receives and pr
 #### The post which is used to C(reate)RUD entries on the database, request is serviced on the following paths
  - `api/adduser`: This is where information about the user of the application's data is received and saved to the database. 
  - `api/addfriend` : This is where information about a user to be added is receive and subsequently saved to the database. 
+#### The put which is used to CRU(pdate)D entries in the database, request is serviced on the following paths
+ - `api/editUser/:id`: This is where updated information about the user is received and subsequently forwarded to the database for modification. 
+#### The delete which is used to CRUD(elete) entries in the database, 
