@@ -20,4 +20,6 @@ As part of the specification for the Web Application, the Server receives and pr
  - `api/addfriend` : This is where information about a user to be added is receive and subsequently saved to the database. 
 #### The put which is used to CRU(pdate)D entries in the database, request is serviced on the following paths
  - `api/editUser/:id`: This is where updated information about the user is received and subsequently forwarded to the database for modification. 
-#### The delete which is used to CRUD(elete) entries in the database, 
+#### The delete which is used to CRUD(elete) entries in the database, request is serviced on the following paths
+ - `api/signout`: This is where information that the user is to be deleted is received and forwarded to the database for action. 
+ - `api/deleteFriend`: This is where information about a user to be deleted is received and forwarded to the database for action. 
