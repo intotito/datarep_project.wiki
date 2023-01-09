@@ -8,3 +8,5 @@ The built in middle ware for parsing response body was used.
 `}));`
 
 `app.use(express.json());`
+
+The server creates and maintains connection with the Database Server (Mongo DB) using the Mongoose Framework for accessing MongoDB Clusters. 
