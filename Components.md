@@ -9,11 +9,11 @@ Fig: Header when a user is signed in
 ![image](https://user-images.githubusercontent.com/85821666/211312886-b9268961-37c2-4945-ae76-0097c6ea54a5.png)
 Fig: Header when no user is signed in
 
-##### Footer
+#### Footer
 This component displays the footer as shown in every page of the Web Application. This container is static and does nothing but display the footer of the Web Application. 
 ![image](https://user-images.githubusercontent.com/85821666/211306522-38bedc02-bc83-4d21-961e-0b12b2280936.png)
 
-### DashBoard
+#### DashBoard
 This component displays a saved user information, these include the personal information and a list of the user's public repositories. Information displayed on this page is dependent on the currently selected user on the SideNav Component. This component maintains state which will cause the component to be re-rendered when the state changes. The component also make use of the Effect hook to load the repository whenever any lifecycle event of the component takes place, the effect is controlled by the value of the currentUser, so the effect will be run not only when the component is mounted but also when the value of the currentUser changes. 
 
 ![image](https://user-images.githubusercontent.com/85821666/211308924-1024e3c6-553e-4e0a-b36c-e51ecb8072d4.png)
