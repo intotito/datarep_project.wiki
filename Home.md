@@ -10,3 +10,7 @@ This wiki page describes the assessment rubrics for this project and explains ho
   - The Application both Client and Server must be structed in stadard, organised and consistent fashion. 
   - There must be comment for each non-obvious line of code.
  
+### Components
+#### Header
+This component displays the header as shown in every page of the Web Application. 
+
