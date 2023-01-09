@@ -15,3 +15,6 @@ As part of the specification for the Web Application, the Server receives and pr
 The get request is serviced on the following paths
  - `api/friends` : This fetches the list of saved users from the Database. The response object contains the number of entries fetched. 
  - `api/user`: This fetches the currentlly signed in user if any, the response object contains the number of entries fetched. 
+The post request is serviced on the following paths
+ - `api/adduser`: This is where information about the user of the application's data is received and saved to the database. 
+ - `api/addfriend' : This is where information about a user to be added is receive and subsequently saved to the database. 
