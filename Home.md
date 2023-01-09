@@ -28,3 +28,5 @@ This component displays a saved user information, these include the personal inf
 
 ### SideNav 
 This component displays the side navigation bar of the Web Application. It forms the basis for navigating through the Application. On the component, the currently logged in user is displayed as the topmost user while a list containing all saved users id displayed under it. Each User displayed on the sidenav will be equally displayed on teh DashBoard when clicked.  This component makes use of the side effect hook to load information from the database when it is mounted. When this component mounts a http request is made to the server to get currently logged in user and the list of saved users, if the former fails to find a user, then the user will be redirected to the login page. The component also maintains a state in the form of the currently logged in user, meaning that whenever the user logs out, it will force a re-render which will inturn result in getting back no value for the user thereby redirecting the user back to the login page. 
+
+![image](https://user-images.githubusercontent.com/85821666/211310394-a325a1cc-6e03-40ad-9085-ea84dc2af32f.png)
