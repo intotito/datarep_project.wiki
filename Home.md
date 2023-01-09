@@ -13,8 +13,13 @@ This wiki page describes the assessment rubrics for this project and explains ho
 ### Components
 #### Header
 This component displays the header as shown in every page of the Web Application. The Header component is rendered in a dynamic way that when the user is logged into the Application the name of the user is displayed on the far right corner of the Header with the Sign out option visible for the user to sign out. 
-When there is no user currently logged in the Header only displays the Application title on the Left hand side of the Header.
-![image](https://user-images.githubusercontent.com/85821666/211306249-d570129e-7ac7-450a-894f-d24993dcaf29.png)
+When there is no user currently logged in the Header only displays the Application title on the Left hand side of the Header. On instantiation of the Component, the currently logged in user represented as a JavaScript object is passed in as a properties which will be used to populate the relevant values in the Component (if there is a logged in user).
 
+![image](https://user-images.githubusercontent.com/85821666/211306249-d570129e-7ac7-450a-894f-d24993dcaf29.png)
+Fig: Header when a user is signed in 
 ### Footer
-This component displays the footer as shown in every page of the Web Application
+This component displays the footer as shown in every page of the Web Application. This container is static and does nothing but display the footer of the Web Application. 
+![image](https://user-images.githubusercontent.com/85821666/211306522-38bedc02-bc83-4d21-961e-0b12b2280936.png)
+
+### DashBoard
+This component displays a saved user information, these include the personal information and a list of the user's public repositories. Information displayed on this page is dependent on the currently selected user on the SideNav Component. This component maintains state which will cause the component to be re-rendered when the state changes. The component also make use of the Effect hook to load the repository whenever any lifecycle event of the component takes place, the effect is controlled by the value of the currentUser, so the effect will be run not only when the component is mounted but also when the value of the currentUser changes. 
