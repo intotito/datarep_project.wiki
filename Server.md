@@ -11,7 +11,7 @@ The built in middle ware for parsing response body was used.
 The server creates and maintains connection with the Database Server (Mongo DB) using the Mongoose Framework for accessing MongoDB Clusters. 
 
 As part of the specification for the Web Application, the Server receives and processes requests for `get, post, put & push` html requests. This inturn generates corresponding reqeusts the Mongo DB database for relevant data to send back to the client making the request. 
-## GET
+# GET
 The get which is used to CR(ead)UD entries from the database request is serviced on the following paths
  - `api/friends` : This fetches the list of saved users from the Database. The response object contains the number of entries fetched. 
  - `api/user`: This fetches the currentlly signed in user if any, the response object contains the number of entries fetched. 
