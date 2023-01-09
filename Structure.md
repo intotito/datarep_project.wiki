@@ -1,0 +1,2 @@
+The Web Application was structured using best practices wherever possible. Each component is contained on a separate file for easing modification. The functional component model was chosen over the class components. This was chosen to avoid the uncertainty involved in using `this` in a react component and to avoid boiler plate codes that involves binding to `this`. 
+The Client and Server side of the application source codes where separated into distinct folder hierarchy 
