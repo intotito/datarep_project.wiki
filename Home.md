@@ -35,3 +35,9 @@ This component displays the side navigation bar of the Web Application. It forms
 This component provides the means of saving a new user in the Web Application. When information about the user is entered more information about the user is fetched using the Github API before finally writing to the underlying MongoDB Database via the Server.
 
 ![image](https://user-images.githubusercontent.com/85821666/211311608-e0b8c1a2-b8f6-46ea-b085-54cef3ac6b4c.png)
+
+
+#### EditUser
+This component is used to edit information about a saved user, this usually is the display name and avatar of the user.
+
+![image](https://user-images.githubusercontent.com/85821666/211312004-5e164681-cc99-4621-addc-1936f1136af3.png)
