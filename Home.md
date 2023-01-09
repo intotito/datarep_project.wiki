@@ -14,4 +14,7 @@ This wiki page describes the assessment rubrics for this project and explains ho
 #### Header
 This component displays the header as shown in every page of the Web Application. The Header component is rendered in a dynamic way that when the user is logged into the Application the name of the user is displayed on the far right corner of the Header with the Sign out option visible for the user to sign out. 
 When there is no user currently logged in the Header only displays the Application title on the Left hand side of the Header.
+![image](https://user-images.githubusercontent.com/85821666/211306249-d570129e-7ac7-450a-894f-d24993dcaf29.png)
 
+### Footer
+This component displays the footer as shown in every page of the Web Application
