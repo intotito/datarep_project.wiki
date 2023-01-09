@@ -17,6 +17,10 @@ When there is no user currently logged in the Header only displays the Applicati
 
 ![image](https://user-images.githubusercontent.com/85821666/211306249-d570129e-7ac7-450a-894f-d24993dcaf29.png)
 Fig: Header when a user is signed in 
+
+![image](https://user-images.githubusercontent.com/85821666/211312886-b9268961-37c2-4945-ae76-0097c6ea54a5.png)
+Fig: Header when no user is signed in
+
 ##### Footer
 This component displays the footer as shown in every page of the Web Application. This container is static and does nothing but display the footer of the Web Application. 
 ![image](https://user-images.githubusercontent.com/85821666/211306522-38bedc02-bc83-4d21-961e-0b12b2280936.png)
@@ -41,3 +45,10 @@ This component provides the means of saving a new user in the Web Application. W
 This component is used to edit information about a saved user, this usually is the display name and avatar of the user.
 
 ![image](https://user-images.githubusercontent.com/85821666/211312004-5e164681-cc99-4621-addc-1936f1136af3.png)
+
+
+#### SignIn
+This component provides the user with the means to sign in and use the Web Application. The Application expects one user using the application at a given time and thus have a collection with only one entry (document) which represents the currently logged in user. When a user signs out the entry is deleted from the database. 
+When a user attempts to sign in the id provided will be crossed checked for validity using the Github API before the user can be let into the application. 
+
+![image](https://user-images.githubusercontent.com/85821666/211313029-bc43a651-59be-4af5-a961-49779175b98d.png)
