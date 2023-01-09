@@ -17,7 +17,7 @@ When there is no user currently logged in the Header only displays the Applicati
 
 ![image](https://user-images.githubusercontent.com/85821666/211306249-d570129e-7ac7-450a-894f-d24993dcaf29.png)
 Fig: Header when a user is signed in 
-### Footer
+##### Footer
 This component displays the footer as shown in every page of the Web Application. This container is static and does nothing but display the footer of the Web Application. 
 ![image](https://user-images.githubusercontent.com/85821666/211306522-38bedc02-bc83-4d21-961e-0b12b2280936.png)
 
@@ -26,7 +26,12 @@ This component displays a saved user information, these include the personal inf
 
 ![image](https://user-images.githubusercontent.com/85821666/211308924-1024e3c6-553e-4e0a-b36c-e51ecb8072d4.png)
 
-### SideNav 
+#### SideNav 
 This component displays the side navigation bar of the Web Application. It forms the basis for navigating through the Application. On the component, the currently logged in user is displayed as the topmost user while a list containing all saved users id displayed under it. Each User displayed on the sidenav will be equally displayed on teh DashBoard when clicked.  This component makes use of the side effect hook to load information from the database when it is mounted. When this component mounts a http request is made to the server to get currently logged in user and the list of saved users, if the former fails to find a user, then the user will be redirected to the login page. The component also maintains a state in the form of the currently logged in user, meaning that whenever the user logs out, it will force a re-render which will inturn result in getting back no value for the user thereby redirecting the user back to the login page. 
 
 ![image](https://user-images.githubusercontent.com/85821666/211310394-a325a1cc-6e03-40ad-9085-ea84dc2af32f.png)
+
+#### AddUser
+This component provides the means of saving a new user in the Web Application. When information about the user is entered more information about the user is fetched using the Github API before finally writing to the underlying MongoDB Database via the Server.
+
+![image](https://user-images.githubusercontent.com/85821666/211311608-e0b8c1a2-b8f6-46ea-b085-54cef3ac6b4c.png)
