@@ -7,3 +7,6 @@ Methods implemented on the Server side of the Web Application were done using th
 
 ### AJAX
 AJAX technology were utilized extensively to extract information from the server, this was mostly done using the `axios` library. 
+
+### Bootstrap
+Bootstrap for react was used extensively for rendering the html component for a better user experience
